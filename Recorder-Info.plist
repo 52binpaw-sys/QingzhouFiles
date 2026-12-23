@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>轻舟录屏</string>
+	<key>CFBundleExecutable</key>
+	<string>Recorder</string>
+	<key>CFBundleIconFile</key>
+	<string>RecorderIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.binpaw.qingzhou.recorder</string>
+	<key>CFBundleName</key>
+	<string>轻舟录屏</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSMultipleInstancesProhibited</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>根据你的选择，把麦克风声音录入视频。</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>根据你的选择，录制屏幕或选定区域并保存在本机。</string>
+</dict>
+</plist>

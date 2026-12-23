@@ -1,0 +1,333 @@
+语言	Language	Idioma	Langue	Sprache	言語
+跟随系统	Follow system	Seguir el sistema	Suivre le système	Systemsprache verwenden	システム設定に従う
+语言设置…	Language settings…	Ajustes de idioma…	Réglages de langue…	Spracheinstellungen…	言語設定…
+界面语言	Interface language	Idioma de la interfaz	Langue de l’interface	Oberflächensprache	表示言語
+切换后立即更新界面；系统对话框的语言由 macOS 决定。	The interface updates immediately. System dialogs use the macOS language.	La interfaz se actualiza al instante. Los diálogos del sistema usan el idioma de macOS.	L’interface est mise à jour immédiatement. Les dialogues système suivent la langue de macOS.	Die Oberfläche wird sofort aktualisiert. Systemdialoge verwenden die macOS-Sprache.	画面の言語はすぐに更新されます。システムのダイアログは macOS の言語に従います。
+新建文件夹	New Folder	Nueva carpeta	Nouveau dossier	Neuer Ordner	新規フォルダ
+新建文本	New Text	Nuevo texto	Nouveau texte	Neuer Text	新規テキスト
+新建文本文件	New Text File	Nuevo archivo de texto	Nouveau fichier texte	Neue Textdatei	新規テキストファイル
+新建文本文档.txt	New Text Document.txt	Nuevo documento de texto.txt	Nouveau document texte.txt	Neues Textdokument.txt	新規テキスト.txt
+剪切	Cut	Cortar	Couper	Ausschneiden	切り取り
+复制	Copy	Copiar	Copier	Kopieren	コピー
+粘贴	Paste	Pegar	Coller	Einfügen	貼り付け
+重命名	Rename	Renombrar	Renommer	Umbenennen	名前を変更
+重命名…	Rename…	Renombrar…	Renommer…	Umbenennen…	名前を変更…
+废纸篓	Trash	Papelera	Corbeille	Papierkorb	ゴミ箱
+预览	Preview	Vista Previa	Aperçu	Vorschau	プレビュー
+属性	Properties	Propiedades	Propriétés	Eigenschaften	情報
+计算器	Calculator	Calculadora	Calculatrice	Rechner	計算機
+截图	Screenshot	Captura de pantalla	Capture d’écran	Bildschirmfoto	スクリーンショット
+更多文件操作	More file actions	Más acciones de archivos	Autres actions sur les fichiers	Weitere Dateiaktionen	その他のファイル操作
+缩略图大小	Thumbnail size	Tamaño de miniaturas	Taille des vignettes	Miniaturgröße	サムネイルのサイズ
+打开文件夹…	Open Folder…	Abrir carpeta…	Ouvrir un dossier…	Ordner öffnen…	フォルダを開く…
+打开文件夹	Open Folder	Abrir carpeta	Ouvrir un dossier	Ordner öffnen	フォルダを開く
+双栏	Dual pane	Doble panel	Double panneau	Zwei Bereiche	2 ペイン
+处理中，请勿退出…	Working, please keep the app open…	Procesando; mantén la aplicación abierta…	Traitement en cours, gardez l’app ouverte…	Vorgang läuft, App bitte geöffnet lassen…	処理中です。アプリを終了しないでください…
+操作提示	Notice	Aviso	Information	Hinweis	お知らせ
+新建标签	New Tab	Nueva pestaña	Nouvel onglet	Neuer Tab	新規タブ
+关闭标签或窗口	Close Tab or Window	Cerrar pestaña o ventana	Fermer l’onglet ou la fenêtre	Tab oder Fenster schließen	タブまたはウインドウを閉じる
+关闭窗口	Close Window	Cerrar ventana	Fermer la fenêtre	Fenster schließen	ウインドウを閉じる
+下一个标签	Next Tab	Pestaña siguiente	Onglet suivant	Nächster Tab	次のタブ
+上一个标签	Previous Tab	Pestaña anterior	Onglet précédent	Vorheriger Tab	前のタブ
+返回上一级	Go to Parent Folder	Ir a la carpeta superior	Dossier parent	Zum übergeordneten Ordner	上のフォルダへ移動
+返回下一级	Return to Child Folder	Volver a la subcarpeta	Revenir au sous-dossier	Zum Unterordner zurück	元のサブフォルダに戻る
+刷新	Refresh	Actualizar	Actualiser	Aktualisieren	再読み込み
+后退	Back	Atrás	Précédent	Zurück	戻る
+前进	Forward	Adelante	Suivant	Vorwärts	進む
+文件夹	Folder	Carpeta	Dossier	Ordner	フォルダ
+收藏	Favorites	Favoritos	Favoris	Favoriten	お気に入り
+收藏当前文件夹	Add Current Folder to Favorites	Añadir carpeta actual a favoritos	Ajouter le dossier actuel aux favoris	Aktuellen Ordner zu Favoriten hinzufügen	現在のフォルダをお気に入りに追加
+重命名收藏…	Rename Favorite…	Renombrar favorito…	Renommer le favori…	Favorit umbenennen…	お気に入りの名前を変更…
+移除收藏（不删除文件）	Remove Favorite (Keep Files)	Quitar favorito (conservar archivos)	Retirer le favori (conserver les fichiers)	Favorit entfernen (Dateien behalten)	お気に入りから削除（ファイルは保持）
+常用文件夹	Common Folders	Carpetas habituales	Dossiers courants	Häufige Ordner	よく使うフォルダ
+个人文件夹	Home	Carpeta personal	Dossier personnel	Benutzerordner	ホーム
+桌面	Desktop	Escritorio	Bureau	Schreibtisch	デスクトップ
+下载	Downloads	Descargas	Téléchargements	Downloads	ダウンロード
+文稿	Documents	Documentos	Documents	Dokumente	書類
+图片	Pictures	Imágenes	Images	Bilder	ピクチャ
+应用程序	Applications	Aplicaciones	Applications	Programme	アプリケーション
+磁盘与外置盘	Disks and External Drives	Discos y unidades externas	Disques et lecteurs externes	Festplatten und externe Laufwerke	ディスクと外部ドライブ
+暂时无法读取	Unable to Read Right Now	No se puede leer en este momento	Lecture momentanément impossible	Derzeit nicht lesbar	現在読み込めません
+复制到此处的路径	Copy Path to This Folder	Copiar ruta de esta carpeta	Copier le chemin de ce dossier	Pfad zu diesem Ordner kopieren	このフォルダのパスをコピー
+复制完整路径	Copy Full Path	Copiar ruta completa	Copier le chemin complet	Vollständigen Pfad kopieren	フルパスをコピー
+路径	Path	Ruta	Chemin	Pfad	パス
+完整路径	Full Path	Ruta completa	Chemin complet	Vollständiger Pfad	フルパス
+复制路径	Copy Path	Copiar ruta	Copier le chemin	Pfad kopieren	パスをコピー
+搜索当前文件夹	Search Current Folder	Buscar en esta carpeta	Rechercher dans ce dossier	Aktuellen Ordner durchsuchen	現在のフォルダを検索
+没有可显示的项目	No Items to Display	No hay elementos para mostrar	Aucun élément à afficher	Keine Elemente vorhanden	表示する項目がありません
+没有匹配的名称	No Matching Names	No hay nombres coincidentes	Aucun nom correspondant	Keine passenden Namen	一致する名前がありません
+打开	Open	Abrir	Ouvrir	Öffnen	開く
+打开方式	Open With	Abrir con	Ouvrir avec	Öffnen mit	このアプリケーションで開く
+在新标签打开	Open in New Tab	Abrir en una pestaña nueva	Ouvrir dans un nouvel onglet	In neuem Tab öffnen	新規タブで開く
+快速预览	Quick Look	Vista rápida	Coup d’œil	Schnellvorschau	クイックルック
+在 Finder 显示	Show in Finder	Mostrar en Finder	Afficher dans le Finder	Im Finder anzeigen	Finder で表示
+群晖云盘	Synology Drive	Synology Drive	Synology Drive	Synology Drive	Synology Drive
+在 Finder 管理…	Manage in Finder…	Gestionar en Finder…	Gérer dans le Finder…	Im Finder verwalten…	Finder で管理…
+现在下载	Download Now	Descargar ahora	Télécharger maintenant	Jetzt laden	今すぐダウンロード
+永久锁定本地副本	Pin Local Copy Permanently	Fijar copia local permanentemente	Épingler la copie locale définitivement	Lokale Kopie dauerhaft anheften	ローカルコピーを常に保持
+取消锁定本地副本	Unpin Local Copy	Desfijar copia local	Désépingler la copie locale	Lokale Kopie lösen	ローカルコピーの固定を解除
+释放空间	Free Up Space	Liberar espacio	Libérer de l’espace	Speicherplatz freigeben	空き領域を増やす
+获取链接	Get Link	Obtener enlace	Obtenir le lien	Link abrufen	リンクを取得
+浏览以前的版本	Browse Previous Versions	Ver versiones anteriores	Parcourir les versions précédentes	Frühere Versionen durchsuchen	以前のバージョンを表示
+压缩为 ZIP	Compress to ZIP	Comprimir en ZIP	Compresser en ZIP	Als ZIP komprimieren	ZIP に圧縮
+制作替身	Make Alias	Crear alias	Créer un alias	Alias erstellen	エイリアスを作成
+共享…	Share…	Compartir…	Partager…	Teilen…	共有…
+标签…	Tags…	Etiquetas…	Tags…	Tags…	タグ…
+颜色标记	Color Label	Etiqueta de color	Étiquette de couleur	Farbmarkierung	カラーラベル
+清除颜色	Clear Color	Quitar color	Effacer la couleur	Farbe entfernen	カラーを解除
+灰色	Gray	Gris	Gris	Grau	グレー
+绿色	Green	Verde	Vert	Grün	グリーン
+紫色	Purple	Morado	Violet	Violett	パープル
+蓝色	Blue	Azul	Bleu	Blau	ブルー
+黄色	Yellow	Amarillo	Jaune	Gelb	イエロー
+红色	Red	Rojo	Rouge	Rot	レッド
+橙色	Orange	Naranja	Orange	Orange	オレンジ
+设为桌面图片	Set Desktop Picture	Establecer como fondo de escritorio	Définir comme fond d’écran	Als Schreibtischhintergrund festlegen	デスクトップピクチャに設定
+复制到…	Copy To…	Copiar a…	Copier vers…	Kopieren nach…	コピー先を選択…
+移动到…	Move To…	Mover a…	Déplacer vers…	Verschieben nach…	移動先を選択…
+移到废纸篓…	Move to Trash…	Mover a la papelera…	Placer dans la corbeille…	In den Papierkorb legen…	ゴミ箱に入れる…
+排序	Sort By	Ordenar por	Trier par	Sortieren nach	並べ替え
+名称	Name	Nombre	Nom	Name	名前
+修改时间	Date Modified	Fecha de modificación	Date de modification	Änderungsdatum	変更日
+大小	Size	Tamaño	Taille	Größe	サイズ
+视图	View	Vista	Présentation	Ansicht	表示
+文件与文件夹显示	Files and Folders	Archivos y carpetas	Fichiers et dossiers	Dateien und Ordner	ファイルとフォルダ
+显示文件后缀名（不修改实际文件名）	Show File Extensions (Display Only)	Mostrar extensiones (solo visualización)	Afficher les extensions (affichage seulement)	Dateiendungen anzeigen (nur Darstellung)	拡張子を表示（表示のみ）
+显示隐藏文件和文件夹	Show Hidden Files and Folders	Mostrar archivos y carpetas ocultos	Afficher les fichiers et dossiers masqués	Versteckte Dateien und Ordner anzeigen	隠しファイルとフォルダを表示
+浏览时按需读取云端图片，生成缩略图	Load Cloud Images on Demand for Thumbnails	Cargar imágenes en la nube para miniaturas	Charger les images cloud à la demande pour les vignettes	Cloud-Bilder bei Bedarf für Miniaturen laden	クラウド画像を必要に応じて読み込みサムネイルを表示
+按需读取会缓存相应文件到本地，占用磁盘空间。	On-demand reading caches files locally and uses disk space.	La lectura bajo demanda guarda archivos localmente y ocupa espacio.	La lecture à la demande met les fichiers en cache local et utilise de l’espace disque.	Das Laden bei Bedarf speichert Dateien lokal und belegt Speicherplatz.	必要に応じた読み込みではファイルがローカルに保存され、ディスク容量を使用します。
+显示图片、视频和文档缩略图	Show Image, Video and Document Thumbnails	Mostrar miniaturas de imágenes, vídeos y documentos	Afficher les vignettes d’images, vidéos et documents	Bild-, Video- und Dokumentminiaturen anzeigen	画像・動画・書類のサムネイルを表示
+用文件夹内图片显示封面（f 图片优先）	Use Folder Images as Covers (Prefer f)	Usar imágenes como portadas de carpeta (priorizar f)	Utiliser les images du dossier comme couverture (priorité à f)	Ordnerbilder als Titelbild verwenden (f bevorzugen)	フォルダ内の画像を表紙に使用（f を優先）
+窗口与标签	Windows and Tabs	Ventanas y pestañas	Fenêtres et onglets	Fenster und Tabs	ウインドウとタブ
+启动时恢复上次打开的标签	Restore Tabs on Launch	Restaurar pestañas al iniciar	Restaurer les onglets au démarrage	Tabs beim Start wiederherstellen	起動時に前回のタブを復元
+新标签默认视图	Default View for New Tabs	Vista predeterminada de nuevas pestañas	Présentation par défaut des nouveaux onglets	Standardansicht für neue Tabs	新規タブのデフォルト表示
+图标	Icons	Iconos	Icônes	Symbole	アイコン
+列表	List	Lista	Liste	Liste	リスト
+删除前提示（确认一次后自动关闭）	Confirm Before Trash (Off After First Confirmation)	Confirmar antes de borrar (se desactiva tras confirmar)	Confirmer avant suppression (désactivé après confirmation)	Vor Löschen bestätigen (nach erster Bestätigung aus)	削除前に確認（初回確認後はオフ）
+生成副本前提示（确认一次后自动关闭）	Confirm Before Duplicating (Off After First Confirmation)	Confirmar antes de duplicar (se desactiva tras confirmar)	Confirmer avant duplication (désactivé après confirmation)	Vor Duplizieren bestätigen (nach erster Bestätigung aus)	複製前に確認（初回確認後はオフ）
+跨文件夹重名仍可选择覆盖或生成副本，覆盖不会自动执行。	Name conflicts in other folders still offer Replace or Duplicate. Replacement is never automatic.	Los conflictos en otras carpetas permiten reemplazar o duplicar. Nunca se reemplaza automáticamente.	En cas de conflit dans un autre dossier, choisissez Remplacer ou Dupliquer. Aucun remplacement automatique.	Bei Namenskonflikten in anderen Ordnern können Sie Ersetzen oder Duplizieren wählen. Es wird nie automatisch ersetzt.	別フォルダで名前が重複した場合は置き換えか複製を選べます。自動では置き換えません。
+快捷操作	Shortcuts	Atajos	Raccourcis	Kurzbefehle	ショートカット
+确定	OK	Aceptar	OK	OK	OK
+取消	Cancel	Cancelar	Annuler	Abbrechen	キャンセル
+确认	Confirm	Confirmar	Confirmer	Bestätigen	確認
+好	OK	Aceptar	OK	OK	OK
+文件属性	File Properties	Propiedades del archivo	Propriétés du fichier	Dateieigenschaften	ファイル情報
+文件夹（未统计内部大小）	Folder (Contents Not Measured)	Carpeta (contenido sin medir)	Dossier (taille du contenu non calculée)	Ordner (Inhalt nicht gemessen)	フォルダ（内部のサイズは未計算）
+未知	Unknown	Desconocido	Inconnu	Unbekannt	不明
+未知错误	Unknown Error	Error desconocido	Erreur inconnue	Unbekannter Fehler	不明なエラー
+归档.zip	Archive.zip	Archivo.zip	Archive.zip	Archiv.zip	アーカイブ.zip
+ 替身	 Alias	 Alias	 alias	 Alias	 のエイリアス
+ 副本	 copy	 copia	 copie	 Kopie	 のコピー
+ 副本 {0}	 copy {0}	 copia {0}	 copie {0}	 Kopie {0}	 のコピー {0}
+（覆盖）	 (Replace)	 (Reemplazar)	 (Remplacer)	 (Ersetzen)	（置き換え）
+生成副本	Duplicate	Crear copia	Dupliquer	Duplizieren	複製を作成
+覆盖	Replace	Reemplazar	Remplacer	Ersetzen	置き換え
+移到废纸篓？	Move to Trash?	¿Mover a la papelera?	Placer dans la corbeille ?	In den Papierkorb legen?	ゴミ箱に入れますか？
+已有同名项目，将生成副本	A Name Conflict Was Found; Create a Copy	Ya existe un elemento con ese nombre; crear copia	Un élément porte déjà ce nom ; créer une copie	Namenskonflikt: Kopie erstellen	同じ名前の項目があるため複製を作成します
+移动所选项目？	Move Selected Items?	¿Mover los elementos seleccionados?	Déplacer les éléments sélectionnés ?	Ausgewählte Elemente verschieben?	選択した項目を移動しますか？
+复制所选项目？	Copy Selected Items?	¿Copiar los elementos seleccionados?	Copier les éléments sélectionnés ?	Ausgewählte Elemente kopieren?	選択した項目をコピーしますか？
+目标已有同名项目	An Item With This Name Already Exists	Ya existe un elemento con ese nombre	Un élément de ce nom existe déjà	Ein Element mit diesem Namen existiert bereits	同じ名前の項目が既に存在します
+移动到这里	Move Here	Mover aquí	Déplacer ici	Hierher verschieben	ここに移動
+复制到这里	Copy Here	Copiar aquí	Copier ici	Hierher kopieren	ここにコピー
+双击文件名重命名；双击图标打开	Double-click the name to rename; double-click the icon to open	Doble clic en el nombre para renombrar; en el icono para abrir	Double-cliquez sur le nom pour renommer, sur l’icône pour ouvrir	Name doppelklicken zum Umbenennen, Symbol zum Öffnen	名前をダブルクリックで変更、アイコンをダブルクリックで開きます
+标签（逗号分隔，留空清除所选项目标签）	Tags (Comma-Separated; Empty Clears Tags)	Etiquetas (separadas por comas; vacío para borrarlas)	Tags (séparés par des virgules ; vide pour les effacer)	Tags (durch Komma getrennt; leer zum Löschen)	タグ（カンマ区切り、空欄で選択項目のタグを削除）
+重命名收藏（不会修改文件夹或路径）	Rename Favorite (Folder and Path Stay Unchanged)	Renombrar favorito (sin cambiar carpeta ni ruta)	Renommer le favori (dossier et chemin inchangés)	Favorit umbenennen (Ordner und Pfad bleiben unverändert)	お気に入りの名前を変更（フォルダとパスは変更しません）
+图片预览	Image Preview	Vista previa de imagen	Aperçu d’image	Bildvorschau	画像プレビュー
+正在加载…	Loading…	Cargando…	Chargement…	Wird geladen…	読み込み中…
+目录不存在或无法访问	The folder does not exist or cannot be accessed.	La carpeta no existe o no es accesible.	Le dossier n’existe pas ou est inaccessible.	Der Ordner existiert nicht oder ist nicht zugänglich.	フォルダが存在しないか、アクセスできません。
+刚才的子文件夹已不存在或无法访问	The previous child folder no longer exists or cannot be accessed.	La subcarpeta anterior ya no existe o no es accesible.	Le sous-dossier précédent n’existe plus ou est inaccessible.	Der vorherige Unterordner existiert nicht mehr oder ist nicht zugänglich.	元のサブフォルダが存在しないか、アクセスできません。
+正在读取…	Reading…	Leyendo…	Lecture…	Wird gelesen…	読み込み中…
+同名项目已存在，请更换名称。	An item with this name already exists. Choose another name.	Ya existe un elemento con ese nombre. Elige otro.	Un élément de ce nom existe déjà. Choisissez un autre nom.	Ein Element mit diesem Namen existiert bereits. Wählen Sie einen anderen Namen.	同じ名前の項目が既に存在します。別の名前を指定してください。
+同名项目已存在，不会覆盖。	An item with this name already exists. It will not be replaced.	Ya existe un elemento con ese nombre. No se reemplazará.	Un élément de ce nom existe déjà. Il ne sera pas remplacé.	Ein Element mit diesem Namen existiert bereits und wird nicht ersetzt.	同じ名前の項目が既に存在するため置き換えません。
+名称不能为空，也不能含 /、: 或使用 .、..	The name cannot be empty, contain / or :, or be . or ..	El nombre no puede estar vacío, contener / o :, ni ser . o ..	Le nom ne peut pas être vide, contenir / ou :, ni être . ou ..	Der Name darf nicht leer sein, / oder : enthalten oder . bzw. .. lauten.	名前は空欄にできません。/ や :、または . と .. は使用できません。
+请只选择一个项目进行重命名	Select only one item to rename.	Selecciona un solo elemento para renombrar.	Sélectionnez un seul élément à renommer.	Wählen Sie zum Umbenennen genau ein Element aus.	名前を変更する項目を1つだけ選択してください。
+名称无效	Invalid name.	Nombre no válido.	Nom non valide.	Ungültiger Name.	無効な名前です。
+剪贴板里没有可粘贴的文件	There are no files to paste in the clipboard.	No hay archivos para pegar en el portapapeles.	Le presse-papiers ne contient aucun fichier à coller.	Die Zwischenablage enthält keine Dateien zum Einfügen.	クリップボードに貼り付け可能なファイルがありません。
+不能把文件夹复制或移动到它自己的内部，请选择其他位置。	A folder cannot be copied or moved inside itself. Choose another location.	No se puede copiar ni mover una carpeta dentro de sí misma. Elige otra ubicación.	Impossible de copier ou déplacer un dossier dans lui-même. Choisissez un autre emplacement.	Ein Ordner kann nicht in sich selbst kopiert oder verschoben werden. Wählen Sie einen anderen Ort.	フォルダをその内部にコピーまたは移動することはできません。別の場所を選択してください。
+所选项目已经在此文件夹，无需移动	The selected items are already in this folder.	Los elementos seleccionados ya están en esta carpeta.	Les éléments sélectionnés se trouvent déjà dans ce dossier.	Die ausgewählten Elemente befinden sich bereits in diesem Ordner.	選択した項目は既にこのフォルダにあります。
+图片暂时无法读取；云端文件可能需要先下载	The image cannot be read right now. A cloud file may need to download first.	No se puede leer la imagen. Puede que el archivo en la nube deba descargarse primero.	L’image est illisible pour le moment. Le fichier cloud doit peut-être être téléchargé.	Das Bild kann derzeit nicht gelesen werden. Eine Cloud-Datei muss eventuell zuerst geladen werden.	現在画像を読み込めません。クラウドファイルのダウンロードが必要な場合があります。
+通过 Finder 调用群晖原生管理菜单；首次需允许辅助功能权限	Uses Synology’s native Finder menu; Accessibility permission is required on first use.	Usa el menú nativo de Synology en Finder; requiere permiso de Accesibilidad la primera vez.	Utilise le menu natif Synology du Finder ; l’autorisation Accessibilité est requise la première fois.	Verwendet das native Synology-Menü im Finder; beim ersten Mal ist die Bedienungshilfen-Berechtigung erforderlich.	Finder の Synology メニューを使用します。初回はアクセシビリティの許可が必要です。
+已在 Finder 选中项目。直接调用群晖菜单需要允许轻舟文件的辅助功能权限：系统设置 → 隐私与安全性 → 辅助功能。允许后重试；也可直接在 Finder 右键执行。	The items are selected in Finder. Allow Accessibility access for this app in System Settings → Privacy & Security → Accessibility, then retry. You can also use Finder’s context menu directly.	Los elementos están seleccionados en Finder. Permite Accesibilidad para esta app en Ajustes del Sistema → Privacidad y seguridad → Accesibilidad y reintenta. También puedes usar el menú contextual de Finder.	Les éléments sont sélectionnés dans le Finder. Autorisez cette app dans Réglages Système → Confidentialité et sécurité → Accessibilité, puis réessayez. Vous pouvez aussi utiliser le menu du Finder.	Die Elemente sind im Finder ausgewählt. Erlauben Sie der App Zugriff unter Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen und versuchen Sie es erneut. Alternativ verwenden Sie das Finder-Kontextmenü.	Finder で項目を選択しました。システム設定 → プライバシーとセキュリティ → アクセシビリティでこのアプリを許可して再試行してください。Finder で直接右クリックすることもできます。
+Finder 未运行。	Finder is not running.	Finder no está en ejecución.	Le Finder n’est pas lancé.	Finder läuft nicht.	Finder が起動していません。
+未定位到 Finder 中所选项目。请在已打开的 Finder 中右键执行群晖操作。	The selected Finder item could not be located. Use Synology’s menu in the open Finder window.	No se pudo localizar el elemento. Usa el menú de Synology en la ventana abierta de Finder.	L’élément sélectionné est introuvable. Utilisez le menu Synology dans la fenêtre du Finder.	Das ausgewählte Finder-Element wurde nicht gefunden. Verwenden Sie das Synology-Menü im geöffneten Finder-Fenster.	選択した項目を Finder で見つけられません。開いている Finder で Synology の操作を実行してください。
+Finder 未能切换到前台，请在 Finder 中右键执行。	Finder could not be brought to the front. Use its context menu directly.	No se pudo poner Finder en primer plano. Usa su menú contextual.	Le Finder n’a pas pu passer au premier plan. Utilisez directement son menu contextuel.	Finder konnte nicht in den Vordergrund gebracht werden. Verwenden Sie dessen Kontextmenü.	Finder を前面に表示できませんでした。Finder で直接右クリックしてください。
+无法定位 Finder 项目位置，请在 Finder 中右键执行。	The Finder item position could not be located. Use Finder’s context menu.	No se pudo localizar la posición del elemento. Usa el menú contextual de Finder.	Impossible de localiser la position de l’élément. Utilisez le menu contextuel du Finder.	Die Position des Finder-Elements wurde nicht gefunden. Verwenden Sie das Finder-Kontextmenü.	Finder の項目の位置を特定できません。Finder で直接右クリックしてください。
+群晖菜单未能执行，请在 Finder 中重试。	The Synology menu command failed. Try again in Finder.	No se pudo ejecutar el comando de Synology. Reintenta en Finder.	La commande Synology a échoué. Réessayez dans le Finder.	Der Synology-Menübefehl ist fehlgeschlagen. Versuchen Sie es im Finder erneut.	Synology メニューの操作に失敗しました。Finder で再試行してください。
+用户废纸篓不可访问，原文件未删除。请在 Finder 中处理。	Your Trash cannot be accessed. The original file was not deleted. Use Finder.	No se puede acceder a la papelera. El original no se eliminó. Usa Finder.	La corbeille est inaccessible. Le fichier original n’a pas été supprimé. Utilisez le Finder.	Der Papierkorb ist nicht zugänglich. Die Originaldatei wurde nicht gelöscht. Verwenden Sie Finder.	ゴミ箱にアクセスできません。元のファイルは削除されていません。Finder で操作してください。
+覆盖已完成。旧项目无法移到废纸篓，已保留在：{0}	Replacement finished. The old item could not be moved to Trash and is kept at: {0}	Reemplazo completado. El elemento anterior no pudo ir a la papelera y se conserva en: {0}	Remplacement terminé. L’ancien élément n’a pas pu être mis à la corbeille et reste à : {0}	Ersetzen abgeschlossen. Das alte Element konnte nicht in den Papierkorb gelegt werden und bleibt unter: {0}	置き換えは完了しました。古い項目をゴミ箱に移動できなかったため、次の場所に保持しています：{0}
+群晖未向此项目提供“{0}”操作，可能与当前下载或锁定状态有关。请在 Finder 中查看可用菜单。	Synology does not offer “{0}” for this item in its current state. Check the available Finder menu commands.	Synology no ofrece «{0}» para este elemento en su estado actual. Consulta las opciones de Finder.	Synology ne propose pas « {0} » pour cet élément dans son état actuel. Consultez le menu du Finder.	Synology bietet „{0}“ für dieses Element im aktuellen Zustand nicht an. Prüfen Sie das Finder-Menü.	この項目の現在の状態では Synology の「{0}」を使用できません。Finder のメニューを確認してください。
+{0} 个项目	{0} items	{0} elementos	{0} éléments	{0} Elemente	{0} 項目
+无法读取：{0}	Unable to read: {0}	No se puede leer: {0}	Lecture impossible : {0}	Lesen nicht möglich: {0}	読み込めません：{0}
+已复制 {0} 个完整路径	Copied {0} full paths	Se copiaron {0} rutas completas	{0} chemins complets copiés	{0} vollständige Pfade kopiert	{0} 件のフルパスをコピーしました
+已复制 {0} 个项目，可前往目标文件夹粘贴	Copied {0} items. Paste them in the destination folder.	Se copiaron {0} elementos. Pégalos en la carpeta de destino.	{0} éléments copiés. Collez-les dans le dossier de destination.	{0} Elemente kopiert. Fügen Sie sie im Zielordner ein.	{0} 項目をコピーしました。コピー先のフォルダで貼り付けてください。
+已剪切 {0} 项；粘贴并确认后才会移动	Cut {0} items. They move only after you paste and confirm.	Se cortaron {0} elementos. Se moverán al pegar y confirmar.	{0} éléments coupés. Ils seront déplacés après collage et confirmation.	{0} Elemente ausgeschnitten. Sie werden erst nach Einfügen und Bestätigung verschoben.	{0} 項目を切り取りました。貼り付けて確認すると移動します。
+名称：{0}\n大小：{1}\n修改时间：{2}\n路径：{3}	Name: {0}\nSize: {1}\nModified: {2}\nPath: {3}	Nombre: {0}\nTamaño: {1}\nModificado: {2}\nRuta: {3}	Nom : {0}\nTaille : {1}\nModification : {2}\nChemin : {3}	Name: {0}\nGröße: {1}\nGeändert: {2}\nPfad: {3}	名前：{0}\nサイズ：{1}\n変更日：{2}\nパス：{3}
+选中 {0} 个项目\n{1}	{0} selected items\n{1}	{0} elementos seleccionados\n{1}	{0} éléments sélectionnés\n{1}	{0} ausgewählte Elemente\n{1}	{0} 項目を選択\n{1}
+共 {0} 个项目\n→ {1}\n\n生成名称：\n{2}\n\n大文件可能需要等待。	{0} items\n→ {1}\n\nResulting names:\n{2}\n\nLarge files may take time.	{0} elementos\n→ {1}\n\nNombres finales:\n{2}\n\nLos archivos grandes pueden tardar.	{0} éléments\n→ {1}\n\nNoms obtenus :\n{2}\n\nLes gros fichiers peuvent prendre du temps.	{0} Elemente\n→ {1}\n\nErgebnisnamen:\n{2}\n\nGroße Dateien können länger dauern.	{0} 項目\n→ {1}\n\n作成する名前：\n{2}\n\n大きなファイルは時間がかかることがあります。
+名称：{0}\n目标：{1}\n\n生成副本会自动增加名称后缀。	Name: {0}\nDestination: {1}\n\nDuplicate adds a suffix automatically.	Nombre: {0}\nDestino: {1}\n\nDuplicar añade un sufijo automáticamente.	Nom : {0}\nDestination : {1}\n\nDupliquer ajoute automatiquement un suffixe.	Name: {0}\nZiel: {1}\n\nDuplizieren fügt automatisch einen Namenszusatz hinzu.	名前：{0}\nコピー先：{1}\n\n複製には自動で名前の末尾が追加されます。
+\n覆盖会替换目标同名项目；文件夹为整体替换，不合并。旧项目将尝试移入废纸篓。	\nReplace substitutes the whole destination item; folders are not merged. The old item will be moved to Trash if possible.	\nReemplazar sustituye el elemento completo; las carpetas no se combinan. Se intentará mover el anterior a la papelera.	\nRemplacer substitue l’élément entier ; les dossiers ne sont pas fusionnés. L’ancien sera mis à la corbeille si possible.	\nErsetzen tauscht das gesamte Zielelement aus; Ordner werden nicht zusammengeführt. Das alte Element wird nach Möglichkeit in den Papierkorb gelegt.	\nコピー先の項目を全体で置き換えます。フォルダは結合しません。古い項目は可能ならゴミ箱に移動します。
+\n此名称已被本批次其他项目使用，或目标包含源项目，不能覆盖，请生成副本。	\nThis name is reserved by another item or the destination contains the source. Choose Duplicate.	\nOtro elemento usa este nombre o el destino contiene el origen. Elige Crear copia.	\nCe nom est réservé ou la destination contient la source. Choisissez Dupliquer.	\nDer Name ist reserviert oder das Ziel enthält die Quelle. Wählen Sie Duplizieren.	\nこの名前は別の項目が使用中か、コピー先にコピー元が含まれます。複製を選んでください。
+共 {0} 个项目，可在废纸篓中找回。\n确认后，之后删除将直接移到废纸篓；可在设置中重新开启提示。	{0} items can be recovered from Trash.\nAfter confirming once, later deletions go directly to Trash. You can restore this prompt in Settings.	Puedes recuperar {0} elementos de la papelera.\nTras confirmar una vez, los siguientes se enviarán directamente. Puedes reactivar este aviso en Ajustes.	{0} éléments pourront être récupérés dans la corbeille.\nAprès confirmation, les suppressions suivantes seront directes. Vous pouvez réactiver cette demande dans les réglages.	{0} Elemente können aus dem Papierkorb wiederhergestellt werden.\nNach dieser Bestätigung erfolgen weitere Löschungen direkt. Die Abfrage kann in den Einstellungen aktiviert werden.	{0} 項目はゴミ箱から復元できます。\n一度確認すると、以後は直接ゴミ箱に移動します。設定で確認を再び有効にできます。
+ · 已选 {0} 项	 · {0} selected	 · {0} seleccionados	 · {0} sélectionnés	 · {0} ausgewählt	 · {0} 項目を選択
+预览提示 {0}/{1}	{0}/{1}   Wheel to zoom · Drag to pan · Arrow keys to switch · Space or Esc to close	{0}/{1}   Rueda para zoom · Arrastrar para mover · Flechas para cambiar · Espacio o Esc para cerrar	{0}/{1}   Molette pour zoomer · Glisser pour déplacer · Flèches pour changer · Espace ou Échap pour fermer	{0}/{1}   Mausrad: Zoom · Ziehen: Verschieben · Pfeiltasten: Wechseln · Leertaste oder Esc: Schließen	{0}/{1}   ホイールで拡大縮小 · ドラッグで移動 · 矢印キーで切替 · スペースまたは Esc で閉じる
+快捷键说明	Space: preview; wheel: zoom at pointer; drag: pan; arrows: switch image.\n⌘ / Shift-click: multi-select; ⌘A: select all; ⌘C: copy; ⌘X: cut; ⌘V: paste.\nDel: Trash (text editing is unaffected).\n⌘T: new tab; ⌘W: close tab; ⇧⌘W: close window.\nLeft gesture / ⌘[: parent folder; right gesture / ⌘]: return to child.	Espacio: vista previa; rueda: zoom; arrastrar: mover; flechas: cambiar imagen.\n⌘ / Mayús-clic: selección múltiple; ⌘A: todo; ⌘C: copiar; ⌘X: cortar; ⌘V: pegar.\nSupr: papelera (no afecta a la edición de texto).\n⌘T: nueva pestaña; ⌘W: cerrar pestaña; ⇧⌘W: cerrar ventana.\nGesto izquierdo / ⌘[: carpeta superior; derecho / ⌘]: volver a subcarpeta.	Espace : aperçu ; molette : zoom ; glisser : déplacer ; flèches : changer d’image.\n⌘ / Maj-clic : sélection multiple ; ⌘A : tout ; ⌘C : copier ; ⌘X : couper ; ⌘V : coller.\nSuppr : corbeille (sans effet sur la saisie de texte).\n⌘T : nouvel onglet ; ⌘W : fermer l’onglet ; ⇧⌘W : fermer la fenêtre.\nGeste gauche / ⌘[ : dossier parent ; droite / ⌘] : revenir au sous-dossier.	Leertaste: Vorschau; Mausrad: Zoom; Ziehen: Verschieben; Pfeiltasten: Bildwechsel.\n⌘ / Umschalt-Klick: Mehrfachauswahl; ⌘A: alles; ⌘C: kopieren; ⌘X: ausschneiden; ⌘V: einfügen.\nEntf: Papierkorb (nicht bei Texteingabe).\n⌘T: neuer Tab; ⌘W: Tab schließen; ⇧⌘W: Fenster schließen.\nGeste links / ⌘[: übergeordneter Ordner; rechts / ⌘]: zurück zum Unterordner.	スペース：プレビュー、ホイール：拡大縮小、ドラッグ：移動、矢印キー：画像切替。\n⌘ / Shift クリック：複数選択、⌘A：すべて選択、⌘C：コピー、⌘X：切り取り、⌘V：貼り付け。\nDel：ゴミ箱へ（文字入力中は文字を削除）。\n⌘T：新規タブ、⌘W：タブを閉じる、⇧⌘W：ウインドウを閉じる。\n左ジェスチャー / ⌘[：上のフォルダ、右 / ⌘]：元のサブフォルダ。
+QuickTime 播放器	QuickTime Player	QuickTime Player	QuickTime Player	QuickTime Player	QuickTime Player
+色彩同步实用工具	ColorSync Utility	Utilidad ColorSync	Utilitaire ColorSync	ColorSync-Dienstprogramm	ColorSyncユーティリティ
+文本编辑	TextEdit	TextEdit	TextEdit	TextEdit	テキストエディット
+脚本编辑器	Script Editor	Editor de Scripts	Éditeur de scripts	Skripteditor	スクリプトエディタ
+备忘录	Notes	Notas	Notes	Notizen	メモ
+Safari 浏览器	Safari	Safari	Safari	Safari	Safari
+谷歌 Chrome	Google Chrome	Google Chrome	Google Chrome	Google Chrome	Google Chrome
+谷歌 Chrome（测试版）	Google Chrome for Testing	Google Chrome para pruebas	Google Chrome for Testing	Google Chrome for Testing	Google Chrome for Testing
+挖象浏览器	Waxiang Browser	Navegador Waxiang	Navigateur Waxiang	Waxiang-Browser	Waxiang ブラウザ
+快手	Kuaishou	Kuaishou	Kuaishou	Kuaishou	快手
+LibreOffice（开发版）	LibreOffice Dev	LibreOffice Dev	LibreOffice Dev	LibreOffice Dev	LibreOffice Dev
+压缩失败：	Compression failed: 	Error al comprimir: 	Échec de la compression : 	Komprimieren fehlgeschlagen: 	圧縮に失敗しました：
+设置	Settings	Ajustes	Réglages	Einstellungen	設定
+右键菜单管理	Context Menu	Menú contextual	Menu contextuel	Kontextmenü	右クリックメニュー
+关闭开关可隐藏对应右键菜单项，不影响文件。	Turn off an item to hide it from the context menu. Files are unchanged.	Desactiva un elemento para ocultarlo del menú contextual. Los archivos no cambian.	Désactivez un élément pour le masquer du menu contextuel. Les fichiers restent inchangés.	Deaktivieren Sie Einträge, um sie im Kontextmenü auszublenden. Dateien bleiben unverändert.	スイッチをオフにすると右クリックメニューから非表示になります。ファイルは変更されません。
+恢复全部右键菜单	Restore All Menu Items	Restaurar todos los elementos	Rétablir tous les éléments	Alle Menüeinträge wiederherstellen	すべてのメニュー項目を復元
+工具栏与文字	Toolbar and Text	Barra y texto	Barre d’outils et texte	Werkzeugleiste und Text	ツールバーと文字
+工具栏文字大小	Toolbar text size	Tamaño del texto de la barra	Taille du texte de la barre	Textgröße der Werkzeugleiste	ツールバーの文字サイズ
+文件名文字大小	Filename text size	Tamaño del nombre de archivo	Taille des noms de fichiers	Textgröße der Dateinamen	ファイル名の文字サイズ
+拖动工具栏图标可调整顺序，重启后保留。	Drag toolbar icons to reorder. The order is saved.	Arrastra los iconos para ordenarlos. El orden se guarda.	Glissez les icônes pour les réorganiser. L’ordre est conservé.	Symbole zum Sortieren ziehen. Die Reihenfolge wird gespeichert.	アイコンをドラッグして並べ替えできます。順序は保存されます。
+恢复默认工具栏顺序	Reset Toolbar Order	Restablecer orden	Rétablir l’ordre	Reihenfolge zurücksetzen	ツールバーの順序をリセット
+反馈	Feedback	Comentarios	Commentaires	Rückmeldung	フィードバック
+发送反馈	Send Feedback	Enviar comentarios	Envoyer un commentaire	Feedback senden	フィードバックを送信
+未找到邮件应用，反馈内容和邮箱已复制，可粘贴到网页邮箱发送。	No mail app found. The report and address were copied. Paste them into webmail to send.	No hay app de correo. Se copiaron el informe y la dirección. Pégalos en tu correo web.	Aucune app de messagerie. Le rapport et l’adresse ont été copiés. Collez-les dans votre webmail.	Keine Mail-App gefunden. Bericht und Adresse wurden kopiert. Fügen Sie sie in Ihr Webmail ein.	メールアプリが見つかりません。内容と宛先をコピーしました。Web メールに貼り付けて送信してください。
+撤销文件操作	Undo File Operation	Deshacer operación	Annuler l’opération	Dateiaktion rückgängig	ファイル操作を取り消す
+项目已被其它文件替换，无法安全撤销。	The item was replaced by another file. Undo is not safe.	Otro archivo reemplazó el elemento. No es seguro deshacer.	L’élément a été remplacé. Impossible d’annuler en sécurité.	Das Element wurde ersetzt. Sicheres Rückgängigmachen ist nicht möglich.	別のファイルに置き換えられたため安全に取り消せません。
+撤销	Undo	Deshacer	Annuler	Rückgängig	取り消す
+官网	Website	Sitio oficial	Site officiel	Webseite	公式サイト
+官方入口	Official Website	Sitio web oficial	Site officiel	Offizielle Webseite	公式サイト
+官网网址（注册域名后填写）	Website URL (set after registering your domain)	URL oficial (tras registrar el dominio)	Adresse du site (après enregistrement du domaine)	Webadresse (nach Domainregistrierung eintragen)	公式サイト URL（ドメイン登録後に入力）
+网址会自动保存，留空时不会打开任何网站。	The address is saved automatically. No website opens when it is empty.	La dirección se guarda automáticamente. Si está vacía, no se abre ningún sitio.	L’adresse est enregistrée automatiquement. Aucun site n’est ouvert si elle est vide.	Die Adresse wird automatisch gespeichert. Ist sie leer, wird keine Webseite geöffnet.	URL は自動保存されます。空欄の場合、サイトは開きません。
+打开官网	Open Website	Abrir sitio oficial	Ouvrir le site	Webseite öffnen	公式サイトを開く
+官网地址尚未配置或格式无效，请在设置中填写。	The website URL is missing or invalid. Set it in Settings.	La URL falta o no es válida. Configúrala en Ajustes.	L’adresse est absente ou invalide. Renseignez-la dans les réglages.	Die Webadresse fehlt oder ist ungültig. Tragen Sie sie in den Einstellungen ein.	URL が未設定か無効です。設定で入力してください。
+无法打开官网，请检查网址或默认浏览器。	Unable to open the website. Check the URL and default browser.	No se pudo abrir el sitio. Comprueba la URL y el navegador predeterminado.	Impossible d’ouvrir le site. Vérifiez l’adresse et le navigateur par défaut.	Die Webseite kann nicht geöffnet werden. Prüfen Sie Adresse und Standardbrowser.	サイトを開けません。URL とデフォルトブラウザを確認してください。
+店铺推广	Store promotion	Promoción de tienda	Promotion de boutique	Shop-Werbung	ショップのご案内
+男装 · 童装	Menswear · Kidswear	Ropa de hombre · Ropa infantil	Mode homme · Enfant	Herrenmode · Kindermode	メンズ・キッズウェア
+逛逛店铺 ↗	Visit store ↗	Visitar tienda ↗	Visiter la boutique ↗	Shop besuchen ↗	ショップを見る ↗
+手机扫码进店	Scan to visit the store	Escanea para visitar la tienda	Scannez pour visiter la boutique	Zum Shop scannen	スキャンしてショップへ
+手机淘宝扫码进店	Scan with the Taobao app	Escanea con la app Taobao	Scannez avec l’app Taobao	Mit der Taobao-App scannen	淘宝アプリでスキャン
+显示男装童装店铺推荐	Show menswear and kidswear store promotion	Mostrar promoción de ropa de hombre e infantil	Afficher la boutique de mode homme et enfant	Shop für Herren- und Kindermode anzeigen	メンズ・キッズショップの案内を表示
+颜色外观	Appearance Colors	Colores de la interfaz	Couleurs de l’interface	Oberflächenfarben	画面の色
+当前标签背景	Active tab background	Fondo de pestaña activa	Fond de l’onglet actif	Hintergrund des aktiven Tabs	現在のタブの背景
+其他标签背景	Other tab background	Fondo de otras pestañas	Fond des autres onglets	Hintergrund anderer Tabs	その他のタブの背景
+标签文字	Tab text	Texto de pestañas	Texte des onglets	Tab-Text	タブの文字
+侧栏背景	Sidebar background	Fondo de la barra lateral	Fond de la barre latérale	Seitenleistenhintergrund	サイドバーの背景
+侧栏选中背景	Sidebar selection background	Fondo de selección lateral	Fond de sélection latérale	Auswahlhintergrund der Seitenleiste	サイドバーの選択背景
+侧栏文字	Sidebar text	Texto de la barra lateral	Texte de la barre latérale	Seitenleistentext	サイドバーの文字
+恢复默认颜色	Reset Colors	Restablecer colores	Rétablir les couleurs	Farben zurücksetzen	色をリセット
+主题配色	Theme	Tema	Thème	Design	テーマ
+默认	Default	Predeterminado	Par défaut	Standard	デフォルト
+海蓝	Ocean	Océano	Océan	Ozean	オーシャン
+森林绿	Forest	Bosque	Forêt	Wald	フォレスト
+浅紫	Lavender	Lavanda	Lavande	Lavendel	ラベンダー
+暖橙	Amber	Ámbar	Ambre	Bernstein	アンバー
+深色	Dark	Oscuro	Sombre	Dunkel	ダーク
+自定义	Custom	Personalizado	Personnalisé	Benutzerdefiniert	カスタム
+鼠标悬停颜色	Hover highlight color	Color al pasar el cursor	Couleur au survol	Hervorhebung beim Zeigen	マウスホバーの色
+缓存管理	Cache Management	Gestión de caché	Gestion du cache	Cacheverwaltung	キャッシュ管理
+清理缩略图缓存	Clear Thumbnail Cache	Limpiar caché de miniaturas	Vider le cache des vignettes	Miniaturcache leeren	サムネイルキャッシュを消去
+缩略图缓存在内存中，退出软件会自动释放。清理后，正在浏览的内容会重新生成缩略图。	Thumbnails are cached in memory and released when the app quits. Visible thumbnails regenerate after clearing.	Las miniaturas se guardan en memoria y se liberan al salir. Al limpiar, las visibles se regeneran.	Les vignettes sont en mémoire et libérées à la fermeture. Les vignettes visibles seront régénérées.	Miniaturen liegen im Arbeitsspeicher und werden beim Beenden freigegeben. Sichtbare Miniaturen werden neu erstellt.	サムネイルはメモリに保存され、終了時に解放されます。消去後、表示中の項目は再生成されます。
+群晖文件内容缓存在云盘原路径中，由群晖管理。释放磁盘空间请选中文件，右键选择群晖云盘→释放空间。	Cloud file contents stay at their Synology Drive paths, managed by Synology. To free disk space, select files and choose Synology Drive → Free Up Space.	Synology gestiona los archivos en su ruta original. Para liberar disco, selecciona archivos y usa Synology Drive → Liberar espacio.	Synology gère les fichiers à leur emplacement d’origine. Pour libérer le disque, sélectionnez les fichiers puis Synology Drive → Libérer de l’espace.	Synology verwaltet Dateien an ihrem ursprünglichen Pfad. Speicher freigeben: Dateien auswählen, Synology Drive → Speicherplatz freigeben.	ファイル内容は元の Synology Drive パスで管理されます。容量を解放するには、項目を選択し Synology Drive → 空き領域を増やすを選んでください。
+释放所选云盘文件空间…	Free Space for Selected Cloud Files…	Liberar espacio de archivos seleccionados…	Libérer l’espace des fichiers sélectionnés…	Speicher für ausgewählte Cloud-Dateien freigeben…	選択したクラウドファイルの空き領域を増やす…
+视频	Video	Vídeo	Vidéo	Video	動画
+新建表格	New spreadsheet	Nueva hoja de cálculo	Nouveau classeur	Neue Tabelle	新規スプレッドシート
+无法读取表格模板	Unable to read the spreadsheet template	No se puede leer la plantilla	Impossible de lire le modèle	Tabellenvorlage konnte nicht gelesen werden	テンプレートを読み込めません
+新建	New	Nuevo	Nouveau	Neu	新規作成
+查看	View	Ver	Affichage	Ansicht	表示
+显示文件后缀名	Show file extensions	Mostrar extensiones	Afficher les extensions	Dateierweiterungen anzeigen	拡張子を表示
+显示隐藏文件	Show hidden files	Mostrar archivos ocultos	Afficher les fichiers masqués	Versteckte Dateien anzeigen	隠しファイルを表示
+文件夹属性	Folder properties	Propiedades de la carpeta	Propriétés du dossier	Ordnereigenschaften	フォルダの情報
+文件右键菜单	File context menu	Menú de archivos	Menu des fichiers	Dateikontextmenü	ファイルの右クリックメニュー
+空白区右键菜单	Blank area context menu	Menú del área vacía	Menu de la zone vide	Kontextmenü für freie Flächen	空白部分の右クリックメニュー
+新建 Word 文档	New Word document	Nuevo documento de Word	Nouveau document Word	Neues Word-Dokument	新規 Word 文書
+无法读取文档模板	Unable to read document template	No se puede leer la plantilla	Impossible de lire le modèle	Dokumentvorlage konnte nicht gelesen werden	文書テンプレートを読み込めません
+文件夹大小未统计	Folder size not calculated	Tamaño de carpeta sin calcular	Taille du dossier non calculée	Ordnergröße nicht berechnet	フォルダのサイズは未計算
+文件夹大小未计入	Folder sizes excluded	Carpetas excluidas del total	Dossiers exclus du total	Ordnergrößen nicht enthalten	フォルダのサイズは含みません
+合计 {0}	Total {0}	Total {0}	Total {0}	Insgesamt {0}	合計 {0}
+所选文件大小；文件夹内部大小未统计	Selected file sizes; folder contents not calculated	Tamaño de archivos; carpetas sin calcular	Taille des fichiers ; dossiers non calculés	Dateigrößen; Ordnerinhalte nicht berechnet	選択ファイルのサイズ（フォルダ内は未計算）
+官网网址	Official website URL	URL del sitio oficial	Adresse du site officiel	Offizielle Website-URL	公式サイトのURL
+检查更新	Check for updates	Buscar actualizaciones	Rechercher des mises à jour	Nach Updates suchen	アップデートを確認
+前往官网下载	Download from website	Descargar del sitio web	Télécharger sur le site	Auf der Website herunterladen	公式サイトでダウンロード
+当前已是最新版本	You have the latest version	Tienes la última versión	Votre version est à jour	Sie haben die neueste Version	最新バージョンです
+无法检查更新，请稍后重试或访问官网。	Cannot check for updates. Try later or visit the website.	No se puede buscar actualizaciones. Visita el sitio web.	Impossible de vérifier les mises à jour. Consultez le site.	Updateprüfung fehlgeschlagen. Besuchen Sie die Website.	更新を確認できません。公式サイトをご確認ください。
+使用指南	Getting started	Guía de uso	Guide de démarrage	Kurzanleitung	使い方
+版本更新记录	Release notes	Notas de versión	Notes de version	Versionshinweise	更新履歴
+轻舟文件使用指南	Welcome to Qingzhou Files	Guía de Qingzhou Files	Bienvenue dans Qingzhou Files	Willkommen bei Qingzhou Files	軽舟ファイルへようこそ
+空格预览，左右键切换图片	Space to preview, arrow keys to switch images	Espacio para previsualizar; flechas para cambiar imágenes	Espace pour prévisualiser, flèches pour changer d’image	Leertaste zur Vorschau, Pfeiltasten zum Bildwechsel	スペースでプレビュー、左右キーで画像を切り替え
+滚轮缩放，按住左键拖动预览图片	Scroll to zoom; hold the left button to pan	Rueda para ampliar; arrastra con el botón izquierdo	Molette pour zoomer, bouton gauche pour déplacer	Mausrad zum Zoomen, linke Maustaste zum Verschieben	ホイールで拡大縮小、左ボタンを押して移動
+开启双栏，拖动文件到另一栏即可复制	Enable dual panes, then drag files across to copy	Activa el panel doble y arrastra para copiar	Activez le double panneau et glissez pour copier	Zwei Bereiche aktivieren und Dateien zum Kopieren ziehen	2ペインを有効にし、別ペインにドラッグしてコピー
+从空白处按住左键拖动，框选多个文件	Drag from empty space to select multiple files	Arrastra desde un espacio vacío para seleccionar varios archivos	Glissez depuis un espace vide pour sélectionner plusieurs fichiers	Von einer freien Stelle ziehen, um mehrere Dateien auszuwählen	空白から左ドラッグして複数ファイルを範囲選択
+设置中可管理右键菜单、语言与主题	Manage context menus, language and theme in Settings	Gestiona menús, idioma y tema en Ajustes	Gérez menus, langue et thème dans les réglages	Kontextmenüs, Sprache und Design in Einstellungen verwalten	設定で右クリックメニュー、言語、テーマを管理
+开始使用	Get started	Comenzar	Commencer	Loslegen	使い始める
+文件夹内图片命名为 f（保留后缀），自动优先作为文件夹封面	Name an image f inside a folder (keep its extension) to use it as the preferred folder cover	Nombra una imagen f (conserva la extensión) para usarla como portada de carpeta	Nommez une image f (gardez son extension) pour la couverture du dossier	Bild im Ordner f nennen (Endung behalten), um es als Ordnerbild zu bevorzugen	フォルダ内の画像を f に変更（拡張子は保持）すると優先的に表紙に使用されます
+修改官网网址	Change website address	Cambiar sitio web	Modifier le site officiel	Website ändern	公式サイトを変更
+请输入管理密码。	Enter the management password.	Introduce la contraseña de administración.	Saisissez le mot de passe de gestion.	Verwaltungspasswort eingeben.	管理パスワードを入力してください。
+解锁	Unlock	Desbloquear	Déverrouiller	Entsperren	ロック解除
+管理密码错误，未修改网址。	Incorrect password. Website unchanged.	Contraseña incorrecta. Sitio sin cambios.	Mot de passe incorrect. Adresse inchangée.	Falsches Passwort. Adresse unverändert.	パスワードが違います。変更していません。
+请输入有效的 HTTPS 官网网址。	Enter a valid HTTPS website address.	Introduce una dirección HTTPS válida.	Saisissez une adresse HTTPS valide.	Gültige HTTPS-Adresse eingeben.	有効なHTTPSアドレスを入力してください。
+官网网址已锁定，修改需要管理密码。	Website address locked. A management password is required to change it.	Sitio bloqueado. Se requiere contraseña para cambiarlo.	Adresse verrouillée. Mot de passe requis pour la modifier.	Website gesperrt. Änderungen erfordern ein Verwaltungspasswort.	公式サイトはロックされています。変更には管理パスワードが必要です。
+密码错误次数过多，请一分钟后重试。	Too many failed attempts. Try again in one minute.	Demasiados intentos. Reintenta en un minuto.	Trop de tentatives. Réessayez dans une minute.	Zu viele Versuche. In einer Minute erneut versuchen.	試行回数が多すぎます。1分後に再試行してください。
+试用与购买	Trial and purchase	Prueba y compra	Essai et achat	Testversion und Kauf	試用と購入
+全部功能免费试用 15 天	Try all features free for 15 days	Prueba todas las funciones gratis durante 15 días	Essayez toutes les fonctions gratuitement pendant 15 jours	Alle Funktionen 15 Tage kostenlos testen	全機能を15日間無料で試用
+试用剩余 {0} 天	{0} trial days remaining	Quedan {0} días de prueba	Il reste {0} jours d’essai	Noch {0} Testtage	試用期間は残り{0}日
+试用已结束，请联系邮箱购买授权。	Your trial has ended. Contact us by email to purchase a license.	La prueba ha terminado. Contacta por correo para comprar una licencia.	Essai terminé. Contactez-nous par e-mail pour acheter une licence.	Testzeit beendet. Lizenzkauf per E-Mail anfragen.	試用期間が終了しました。購入はメールでお問い合わせください。
+联系邮箱购买	Contact us to purchase	Contactar para comprar	Nous contacter pour acheter	Kauf per E-Mail	購入のお問い合わせ
+购买轻舟文件授权	Purchase a Qingzhou Files license	Comprar licencia de Qingzhou Files	Acheter une licence Qingzhou Files	Qingzhou Files-Lizenz kaufen	軽舟ファイルのライセンス購入
+你好，我想购买轻舟文件授权，请告知价格和付款方式。	Hello, I would like to purchase a Qingzhou Files license. Please send pricing and payment details.	Hola, deseo comprar una licencia. Indica precio y forma de pago.	Bonjour, je souhaite acheter une licence. Merci de préciser le prix et le paiement.	Hallo, ich möchte eine Lizenz kaufen. Bitte teilen Sie Preis und Zahlungsart mit.	ライセンス購入を希望します。料金と支払い方法をお知らせください。
+未找到邮件应用，购买联系邮箱已复制。	No email app found. Purchase contact email copied.	No hay aplicación de correo. Dirección copiada.	Application e-mail introuvable. Adresse copiée.	Keine E-Mail-App gefunden. Kontaktadresse kopiert.	メールアプリがありません。連絡先をコピーしました。
+输入授权码	Enter license code	Introducir licencia	Saisir une licence	Lizenzcode eingeben	ライセンスコードを入力
+授权码无效或不属于这台设备。	Invalid license code or wrong device.	Licencia no válida para este dispositivo.	Licence invalide pour cet appareil.	Lizenz ungültig oder für ein anderes Gerät.	ライセンスが無効か、別の端末用です。
+已激活完整功能	All features activated	Funciones completas activadas	Toutes les fonctions sont activées	Alle Funktionen aktiviert	全機能が有効です
+试用结束后保留文件管理功能；隐藏推广、修改颜色和调整缩略图大小需要付费激活。	After the trial, file management remains available. Hiding the shop promotion, changing colors and adjusting thumbnail size require activation.	Tras la prueba, la gestión de archivos sigue disponible. Ocultar promoción, colores y tamaño de miniaturas requieren activación.	Après l’essai, la gestion de fichiers reste disponible. Masquer la promotion, les couleurs et la taille des miniatures nécessitent une activation.	Nach dem Test bleibt die Dateiverwaltung nutzbar. Werbung ausblenden, Farben und Vorschaubildgröße erfordern Aktivierung.	試用終了後もファイル管理は利用可能です。広告非表示、色変更、サムネイルサイズ調整には有料認証が必要です。
+一次付费，终身使用	Pay once, use for life	Un solo pago, uso de por vida	Un seul paiement, utilisation à vie	Einmal zahlen, lebenslang nutzen	一度の購入でずっと使える
+使用手机淘宝扫一扫	Scan with the Taobao app	Escanea con la app Taobao	Scannez avec l’application Taobao	Mit der Taobao-App scannen	淘宝アプリでスキャン
+购买授权	Buy a license	Comprar licencia	Acheter une licence	Lizenz kaufen	ライセンスを購入
+复制设备编号	Copy device ID	Copiar ID de dispositivo	Copier l’identifiant de l’appareil	Geräte-ID kopieren	端末IDをコピー
+购买前请先邮件确认价格。打开支付宝扫一扫付款，核对收款人；付款后发送订单号和设备编号至 52binpaw@gmail.com，核实到账后发送授权码。	Confirm the price by email before paying. Scan with Alipay and verify the recipient. Email the payment order number and device ID to 52binpaw@gmail.com. A license code will be sent after receipt is verified.	Confirma el precio por correo antes de pagar. Escanea con Alipay y verifica el destinatario. Envía el pedido y el ID del dispositivo a 52binpaw@gmail.com para recibir la licencia tras verificar el pago.	Confirmez le prix par e-mail avant paiement. Scannez avec Alipay et vérifiez le destinataire. Envoyez le numéro de paiement et l’identifiant à 52binpaw@gmail.com. La licence sera envoyée après vérification.	Preis vor Zahlung per E-Mail bestätigen. Mit Alipay scannen, Empfänger prüfen. Zahlungsnummer und Geräte-ID an 52binpaw@gmail.com senden. Lizenzversand nach Zahlungseingang.	お支払い前にメールで料金をご確認ください。Alipayでスキャンし受取人を確認。決済番号と端末IDを52binpaw@gmail.comへ送信してください。入金確認後にコードをお送りします。
+海外付款方式请先邮件联系；暂未开通在线美元支付。	For international payment, contact us by email first. Online USD payments are not available yet.	Para pagos internacionales, contacta por correo. Pago en USD en línea aún no disponible.	Paiement international : contactez-nous par e-mail. Le paiement USD en ligne n’est pas encore disponible.	Internationale Zahlung vorher per E-Mail klären. Online-USD-Zahlung noch nicht verfügbar.	海外からのお支払いはメールでご相談ください。オンライン米ドル決済は未対応です。
+展开详情	Show details	Mostrar detalles	Afficher les détails	Details anzeigen	詳細を表示
+收起详情	Hide details	Ocultar detalles	Masquer les détails	Details ausblenden	詳細を閉じる
+关闭店铺推广	Hide sidebar promotions	Ocultar promociones	Masquer les promotions	Werbung ausblenden	サイドバー広告を非表示
+显示店铺推广	Show sidebar promotions	Mostrar promociones	Afficher les promotions	Werbung anzeigen	サイドバー広告を表示
+管理密码错误，设置未修改。	Incorrect management password. Settings unchanged.	Contraseña incorrecta. Sin cambios.	Mot de passe incorrect. Aucun changement.	Falsches Passwort. Einstellungen unverändert.	管理パスワードが違います。設定は変更していません。
+免费版包含侧栏店铺推广，关闭需要管理密码。	The free app includes sidebar promotions. Hiding them requires the management password.	La app gratuita incluye promociones. Se requiere contraseña para ocultarlas.	L’app gratuite inclut des promotions. Mot de passe requis pour les masquer.	Die kostenlose App enthält Werbung. Zum Ausblenden ist das Verwaltungspasswort erforderlich.	無料版にはサイドバー広告が表示されます。非表示には管理パスワードが必要です。
+合作推广	Sponsored	Patrocinado	Sponsorisé	Gesponsert	スポンサー広告
+支持作者	Support the author	Apoyar al autor	Soutenir l’auteur	Autor unterstützen	作者を支援
+自愿赞助	Voluntary support	Apoyo voluntario	Soutien volontaire	Freiwillig unterstützen	任意で支援
+软件全部功能免费，赞助完全自愿，不影响使用。	All app features are free. Support is optional and does not affect usage.	Todas las funciones son gratuitas. El apoyo es opcional.	Toutes les fonctions sont gratuites. Le soutien est facultatif.	Alle Funktionen sind kostenlos. Unterstützung ist freiwillig.	全機能無料です。支援は任意で、利用に影響しません。
+软件全部功能免费。赞助完全自愿，金额随意，不影响任何功能。可使用支付宝扫一扫支持作者；海外方式请联系邮箱。	All features are free. Support is optional, in any amount, and unlocks no features. Scan with Alipay to support the author; email us for international options.	Todas las funciones son gratis. Apoyo opcional por cualquier importe. Escanea con Alipay; consulta por correo opciones internacionales.	Toutes les fonctions sont gratuites. Soutien libre et facultatif, sans déblocage. Scannez avec Alipay ; contactez-nous pour l’international.	Alle Funktionen sind kostenlos. Freiwillige Unterstützung in beliebiger Höhe, ohne Freischaltung. Mit Alipay scannen; internationale Optionen per E-Mail.	全機能無料です。支援の有無や金額は機能に影響しません。Alipayで支援できます。海外からの支援はメールでご相談ください。
+广告合作	Advertise with us	Anúnciate aquí	Partenariat publicitaire	Werbepartnerschaft	広告のご相談
+欢迎品牌合作	Brand partners welcome	Colaboración con marcas	Partenaires bienvenus	Markenpartner willkommen	ブランド提携を歓迎
+联系作者	Contact the author	Contactar al autor	Contacter l’auteur	Autor kontaktieren	作者に連絡
+点击放大二维码	Click to enlarge QR code	Ampliar código QR	Agrandir le code QR	QR-Code vergrößern	クリックしてQRを拡大
+使用手机拼多多扫一扫	Scan with the Pinduoduo app	Escanea con Pinduoduo	Scannez avec Pinduoduo	Mit Pinduoduo scannen	拼多多アプリでスキャン
+拼多多 · 童装	Pinduoduo · Kidswear	Pinduoduo · Ropa infantil	Pinduoduo · Enfants	Pinduoduo · Kindermode	拼多多 · 子供服
+显示与操作	Display & controls	Visualización y controles	Affichage et commandes	Anzeige und Bedienung	表示と操作
+广告	Advertisement	Publicidad	Publicité	Werbung	広告
+查看详情 ↗	View details ↗	Ver detalles ↗	Voir les détails ↗	Details ansehen ↗	詳細を見る ↗
+关闭广告	Hide advertisements	Ocultar anuncios	Masquer les publicités	Werbung ausblenden	広告を非表示
+显示广告	Show advertisements	Mostrar anuncios	Afficher les publicités	Werbung anzeigen	広告を表示
+侧栏包含两个广告位，关闭需要管理密码。	The sidebar contains two ad slots. Hiding them requires the management password.	La barra lateral contiene dos anuncios. Se necesita la contraseña de administración para ocultarlos.	La barre latérale contient deux espaces publicitaires. Leur masquage nécessite le mot de passe administrateur.	Die Seitenleiste enthält zwei Werbeplätze. Zum Ausblenden ist das Verwaltungspasswort erforderlich.	サイドバーに2つの広告枠があります。非表示には管理パスワードが必要です。
+收集篮	File shelf	Bandeja de archivos	Panier de fichiers	Dateiablage	ファイルシェルフ
+加入收集篮	Add to file shelf	Añadir a la bandeja	Ajouter au panier	Zur Dateiablage hinzufügen	シェルフに追加
+已收集 {0} 个项目	Collected {0} items	{0} elementos recogidos	{0} éléments collectés	{0} Objekte gesammelt	{0}項目を収集済み
+置顶	Keep on top	Mantener encima	Toujours au premier plan	Im Vordergrund halten	最前面に表示
+清空收集篮	Clear shelf	Vaciar bandeja	Vider le panier	Ablage leeren	シェルフを空にする
+复制全部	Copy all	Copiar todo	Tout copier	Alle kopieren	すべてコピー
+拖出全部	Drag all out	Arrastrar todo	Tout faire glisser	Alle herausziehen	すべてドラッグ
+从收集篮移除	Remove from shelf	Quitar de la bandeja	Retirer du panier	Aus Ablage entfernen	シェルフから除く
+加入所选文件	Add selected files	Añadir archivos seleccionados	Ajouter la sélection	Ausgewählte Dateien hinzufügen	選択ファイルを追加
+复制到当前文件夹	Copy to current folder	Copiar a la carpeta actual	Copier dans le dossier actuel	In aktuellen Ordner kopieren	現在のフォルダにコピー
+把文件拖到这里	Drop files here	Suelta archivos aquí	Déposez les fichiers ici	Dateien hier ablegen	ここにファイルをドロップ
+拖文件时摇晃鼠标唤出	Shake while dragging to open	Agitar al arrastrar para abrir	Agiter pendant le glissement pour ouvrir	Beim Ziehen schütteln zum Öffnen	ドラッグ中にマウスを振って開く
+按住这里，将全部文件一起拖出。	Drag from here to copy all items together.	Arrastra desde aquí todos los elementos juntos.	Faites glisser depuis ici tous les éléments ensemble.	Von hier alle Objekte gemeinsam herausziehen.	ここからすべてのファイルをまとめてドラッグできます。
+跨文件夹收集，再一起拖到微信、文件夹或其他应用。	Collect across folders, then drag into WeChat, folders or other apps.	Recoge archivos de varias carpetas y arrástralos a WeChat, carpetas u otras apps.	Rassemblez les fichiers de plusieurs dossiers puis glissez-les dans WeChat ou une autre app.	Dateien aus mehreren Ordnern sammeln und in WeChat, Ordner oder andere Apps ziehen.	複数フォルダから集めて、WeChatやフォルダ、ほかのアプリへドラッグ。
+也可在轻舟中选中文件，右键加入收集篮。	Or select files in Qingzhou and choose Add to file shelf from the context menu.	O selecciona archivos en Qingzhou y añádelos desde el menú contextual.	Ou sélectionnez les fichiers dans Qingzhou et ajoutez-les via le menu contextuel.	Oder Dateien in Qingzhou per Kontextmenü zur Ablage hinzufügen.	軽舟でファイルを選び、右クリックでシェルフに追加できます。
+仅暂存文件引用，移除和清空不会删除原文件；退出软件后清空。	Only file references are kept. Removing or clearing keeps originals. The shelf resets on quit.	Solo guarda referencias. Quitar o vaciar conserva los originales. Se vacía al salir.	Seules les références sont conservées. Les originaux restent intacts. Le panier se vide à la fermeture.	Nur Dateiverweise. Entfernen oder Leeren behält Originale. Beim Beenden wird die Ablage geleert.	参照のみを一時保持します。除去やクリアで元ファイルは削除されません。アプリ終了時に空になります。
+文件已移动或不可用，请重新加入。	Files moved or unavailable. Add them again.	Archivos movidos o no disponibles. Añádelos otra vez.	Fichiers déplacés ou indisponibles. Ajoutez-les à nouveau.	Dateien verschoben oder nicht verfügbar. Erneut hinzufügen.	ファイルが移動されたか利用できません。再追加してください。
+收集篮最多暂存 500 个项目。	The shelf holds up to 500 items.	La bandeja admite hasta 500 elementos.	Le panier contient jusqu’à 500 éléments.	Die Ablage fasst bis zu 500 Objekte.	シェルフは最大500項目まで保持できます。
+跨文件夹选图，加入收集篮后一起拖出	Collect files across folders and drag them out together from the shelf	Recoge archivos de varias carpetas y arrástralos juntos desde la bandeja	Rassemblez des fichiers de plusieurs dossiers puis glissez-les ensemble	Dateien aus mehreren Ordnern sammeln und gemeinsam herausziehen	複数フォルダから選び、シェルフからまとめてドラッグ

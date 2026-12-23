@@ -1,0 +1,7 @@
+*.app/
+构建日志.txt
+.DS_Store
+Assets/OwnerSettings.plist
+Assets/AlipayPayment.jpg
+Assets/StoreQRCode*.png
+Assets/PDDStoreQRCode.png
